@@ -1,0 +1,9 @@
+Proxy target,Feature set,AUC,AUC - 0.50,Contribution band
+Age 35 plus,All except target,0.699,0.199,Moderate evidence
+Age 35 plus,Behaviour only,0.662,0.162,Moderate evidence
+Disability,All except target,0.679,0.179,Moderate evidence
+Disability,Behaviour only,0.581,0.081,Limited evidence
+IMD low 0-30 vs high 70-100,All except target,0.762,0.262,Strong evidence
+IMD low 0-30 vs high 70-100,Behaviour only,0.632,0.132,Moderate evidence
+Prior education low,All except target,0.665,0.165,Moderate evidence
+Prior education low,Behaviour only,0.648,0.148,Moderate evidence

@@ -1,0 +1,13 @@
+Feature set,Model,AUC,Balanced accuracy,F1,Brier score,Number of features
+Full,HGB,0.914,0.829,0.839,0.114,31
+Full,Random forest,0.909,0.822,0.832,0.119,31
+Full,Logistic regression,0.904,0.817,0.827,0.121,31
+Sensitive removed,HGB,0.914,0.828,0.838,0.114,28
+Sensitive removed,Random forest,0.909,0.823,0.833,0.119,28
+Sensitive removed,Logistic regression,0.903,0.817,0.827,0.122,28
+Behaviour only,HGB,0.913,0.83,0.84,0.114,22
+Behaviour only,Random forest,0.909,0.823,0.833,0.118,22
+Behaviour only,Logistic regression,0.9,0.813,0.824,0.123,22
+Proxy controlled,HGB,0.914,0.83,0.84,0.114,23
+Proxy controlled,Random forest,0.909,0.82,0.83,0.118,23
+Proxy controlled,Logistic regression,0.9,0.814,0.824,0.123,23

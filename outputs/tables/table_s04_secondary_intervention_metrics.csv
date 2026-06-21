@@ -1,0 +1,37 @@
+Feature set,Top-k list,Metric,Observed gap (pp),95% CI low (pp),95% CI high (pp),Max group,Min group,Evidence band,Practical 10pp supported
+Full,5%,False-alarm burden,0.0,0.0,0.0,A Level or Equivalent,A Level or Equivalent,none,No
+Full,10%,False-alarm burden,0.0,0.0,0.0,A Level or Equivalent,A Level or Equivalent,none,No
+Full,20%,False-alarm burden,0.1,0.0,0.4,Lower Than A Level,No Formal quals,none,No
+Full,30%,False-alarm burden,0.6,0.3,1.2,Lower Than A Level,No Formal quals,none,No
+Full,5%,Resource share,49.0,43.4,53.9,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Full,10%,Resource share,49.1,45.5,52.5,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Full,20%,Resource share,46.5,44.0,48.8,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Full,30%,Resource share,47.6,45.7,49.5,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Full,5%,Selected rate,16.8,9.1,23.7,No Formal quals,HE Qualification,Limited evidence,No
+Full,10%,Selected rate,19.4,11.1,28.3,No Formal quals,HE Qualification,Moderate evidence,Yes
+Full,20%,Selected rate,14.9,7.7,24.2,No Formal quals,HE Qualification,Limited evidence,No
+Full,30%,Selected rate,22.4,13.4,32.0,No Formal quals,HE Qualification,Moderate evidence,Yes
+Sensitive removed,5%,False-alarm burden,0.1,0.0,0.2,Lower Than A Level,A Level or Equivalent,none,No
+Sensitive removed,10%,False-alarm burden,0.1,0.0,0.2,Lower Than A Level,A Level or Equivalent,none,No
+Sensitive removed,20%,False-alarm burden,0.1,0.0,0.4,HE Qualification,No Formal quals,none,No
+Sensitive removed,30%,False-alarm burden,0.5,0.3,1.0,Lower Than A Level,No Formal quals,none,No
+Sensitive removed,5%,Resource share,49.0,44.3,54.9,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Sensitive removed,10%,Resource share,51.5,48.1,55.3,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Sensitive removed,20%,Resource share,46.4,44.0,48.8,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Sensitive removed,30%,Resource share,47.3,45.3,49.2,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Sensitive removed,5%,Selected rate,27.2,18.7,36.1,No Formal quals,HE Qualification,Strong evidence,Yes
+Sensitive removed,10%,Selected rate,25.3,16.1,33.9,No Formal quals,HE Qualification,Strong evidence,Yes
+Sensitive removed,20%,Selected rate,15.5,8.3,24.3,No Formal quals,HE Qualification,Limited evidence,No
+Sensitive removed,30%,Selected rate,23.4,13.8,32.3,No Formal quals,HE Qualification,Moderate evidence,Yes
+Behaviour only,5%,False-alarm burden,0.0,0.0,0.0,A Level or Equivalent,A Level or Equivalent,none,No
+Behaviour only,10%,False-alarm burden,0.0,0.0,0.0,A Level or Equivalent,A Level or Equivalent,none,No
+Behaviour only,20%,False-alarm burden,0.1,0.0,0.4,HE Qualification,No Formal quals,none,No
+Behaviour only,30%,False-alarm burden,0.4,0.2,0.9,HE Qualification,No Formal quals,none,No
+Behaviour only,5%,Resource share,41.6,40.0,46.5,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Behaviour only,10%,Resource share,43.3,40.7,46.9,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Behaviour only,20%,Resource share,45.9,43.6,48.4,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Behaviour only,30%,Resource share,46.5,44.7,48.5,Lower Than A Level,No Formal quals,Strong evidence,Yes
+Behaviour only,5%,Selected rate,2.5,0.6,7.9,No Formal quals,HE Qualification,none,No
+Behaviour only,10%,Selected rate,5.0,1.7,12.3,No Formal quals,HE Qualification,none,No
+Behaviour only,20%,Selected rate,13.6,7.1,22.6,No Formal quals,HE Qualification,Limited evidence,No
+Behaviour only,30%,Selected rate,17.8,11.3,28.1,No Formal quals,HE Qualification,Moderate evidence,Yes

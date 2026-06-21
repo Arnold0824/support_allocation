@@ -1,0 +1,4 @@
+Feature set,Standard AUC gap (pp),Standard FNR gap (pp),Standard FPR gap (pp),Calibration gap (pp),Top-10% support-recall gap (pp),Top-10% support-recall 95% CI (pp),Top-10% evidence band,Interpretation
+Full,1.7,10.0,19.6,1.5,24.4,13.8 to 38.7,Moderate evidence,small AUC gap but strong intervention support-recall gap
+Sensitive removed,1.3,9.2,28.1,2.2,34.8,21.7 to 46.3,Strong evidence,small AUC gap but strong intervention support-recall gap
+Behaviour only,1.3,2.4,17.2,5.0,2.9,1.6 to 13.4,none,no strong top-k intervention mismatch signal

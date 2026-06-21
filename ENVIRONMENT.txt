@@ -1,0 +1,6 @@
+Python package snapshot for the public support-allocation audit folder.
+numpy==2.4.3
+pandas==2.2.2
+scikit-learn==1.8.0
+matplotlib==3.9.2
+Pillow==12.1.1

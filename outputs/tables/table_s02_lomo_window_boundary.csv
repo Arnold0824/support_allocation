@@ -1,0 +1,9 @@
+Window day,Feature set,AUC mean,AUC min,AUC max,Modules with AUC >= 0.75,Modules with AUC >= 0.80,Top-10% gap mean (pp),Top-10% gap min (pp),Top-10% gap max (pp),Modules with top-10% gap >= 10pp,Modules with top-10% gap >= 15pp,Boundary interpretation
+0,Full,0.719,0.617,0.76,1/7,0/7,17.0,11.1,20.3,7/7,5/7,mixed cross-module timing evidence
+0,Sensitive removed,0.714,0.606,0.758,1/7,0/7,18.3,11.2,22.5,7/7,6/7,mixed cross-module timing evidence
+30,Full,0.786,0.663,0.852,5/7,4/7,9.1,4.2,13.4,3/7,0/7,mixed cross-module timing evidence
+30,Sensitive removed,0.778,0.63,0.851,5/7,4/7,10.4,4.9,19.7,3/7,2/7,mixed cross-module timing evidence
+60,Full,0.829,0.665,0.89,6/7,6/7,10.6,3.1,17.7,4/7,3/7,mixed cross-module timing evidence
+60,Sensitive removed,0.827,0.645,0.892,6/7,6/7,9.4,4.6,18.0,2/7,1/7,mixed cross-module timing evidence
+90,Full,0.857,0.685,0.925,6/7,6/7,8.8,2.2,13.4,3/7,0/7,mixed cross-module timing evidence
+90,Sensitive removed,0.854,0.676,0.925,6/7,6/7,13.7,6.0,19.0,6/7,3/7,mixed cross-module timing evidence

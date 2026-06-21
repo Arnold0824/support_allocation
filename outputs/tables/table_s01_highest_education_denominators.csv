@@ -1,0 +1,17 @@
+Feature set,Top-k list,Highest-education group,Group rows,Unsuccessful base rate (%),Selected rows,Selected rate (%),Support recall (%),Benefit count,Burden count
+Full,5%,No Formal quals,102,65.7,20,19.6,29.9,20,0
+Full,5%,Lower Than A Level,3952,61.6,259,6.6,10.6,259,0
+Full,5%,A Level or Equivalent,4167,47.9,168,4.0,8.4,168,0
+Full,5%,HE Qualification,1452,44.3,41,2.8,6.4,41,0
+Full,10%,No Formal quals,102,65.7,27,26.5,40.3,27,0
+Full,10%,Lower Than A Level,3952,61.6,506,12.8,20.8,506,0
+Full,10%,A Level or Equivalent,4167,47.9,340,8.2,17.0,340,0
+Full,10%,HE Qualification,1452,44.3,102,7.0,15.9,102,0
+Sensitive removed,5%,No Formal quals,102,65.7,30,29.4,44.8,30,0
+Sensitive removed,5%,Lower Than A Level,3952,61.6,269,6.8,11.0,268,1
+Sensitive removed,5%,A Level or Equivalent,4167,47.9,157,3.8,7.9,157,0
+Sensitive removed,5%,HE Qualification,1452,44.3,32,2.2,5.0,32,0
+Sensitive removed,10%,No Formal quals,102,65.7,31,30.4,46.3,31,0
+Sensitive removed,10%,Lower Than A Level,3952,61.6,534,13.5,21.9,533,1
+Sensitive removed,10%,A Level or Equivalent,4167,47.9,336,8.1,16.8,336,0
+Sensitive removed,10%,HE Qualification,1452,44.3,74,5.1,11.5,74,0

@@ -1,0 +1,9 @@
+Dataset,Capacity scenario,Top-k list,Best policy,Constraint-pass share,Mean resource-gap delta (pp),Mean support-recall loss (pp),Mean false-alarm gap increase (pp),Interpretation
+OULAD,severely scarce support list,5%,equal-group quota,0.557,-43.2,0.4,5.8,frequent low-cost pass under tested constraints
+OULAD,scarce advising list,10%,equal-group quota,0.19,-39.8,1.7,16.4,scarce low-cost pass; tradeoff boundary remains visible
+OULAD,moderate outreach list,20%,group-size quota,0.036,-6.2,0.4,-1.5,scarce low-cost pass; tradeoff boundary remains visible
+OULAD,broad monitoring list,30%,group-size quota,0.034,-6.1,0.7,-2.1,scarce low-cost pass; tradeoff boundary remains visible
+UCI,severely scarce support list,5%,equal-group quota,0.75,-20.2,0.6,0.7,frequent low-cost pass under tested constraints
+UCI,scarce advising list,10%,group-size quota,0.427,7.7,0.9,-0.6,conditional low-cost pass under tested constraints
+UCI,moderate outreach list,20%,need-aware quota,0.365,8.2,1.3,-1.6,conditional low-cost pass under tested constraints
+UCI,broad monitoring list,30%,need-aware quota,0.333,6.9,1.9,0.9,conditional low-cost pass under tested constraints

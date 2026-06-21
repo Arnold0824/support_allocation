@@ -1,0 +1,14 @@
+# Raw data are obtained separately.
+OULAD/
+UCI_data/
+
+# Runtime outputs.
+results/runs/
+results/**/predictions*.csv
+*_predictions.csv
+
+# Python caches.
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
